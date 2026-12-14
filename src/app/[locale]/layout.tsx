@@ -4,7 +4,6 @@ import { ViewTransitions } from "next-view-transitions";
 import { Manrope, Newsreader } from "next/font/google";
 import "../globals.css";
 import { StructuredData } from "@/components/structured-data";
-import { Analytics } from "@vercel/analytics/react";
 import { getDictionary } from "@/i18n";
 import { htmlLang, isLocale, locales, openGraphLocale } from "@/i18n/config";
 import { SITE_URL, languageAlternates } from "@/lib/site";
@@ -101,7 +100,6 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
           suppressHydrationWarning
         >
           {children}
-          <Analytics />
         </body>
       </html>
     </ViewTransitions>

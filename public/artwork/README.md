@@ -3,7 +3,8 @@
 The gallery rotates through the six selected works every 30 seconds. Images
 are stored locally, and their credits and localized descriptions change together.
 All works are public domain under The Met Open Access program. Reproductions
-are compressed and displayed in their original proportions, without cropping.
+are displayed in their original proportions, without cropping. The gallery
+uses optimized WebP copies at 640 and 1120 pixels wide in `src/assets/artwork`.
 
 ## Cypresses, 1889
 

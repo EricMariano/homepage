@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfólio de Eric Mariano
 
-## Getting Started
+Site em Next.js com versões em português e inglês. Os posts em `content/posts` são lidos durante o build. Para publicar um post novo, adicione o Markdown ao repositório e faça um novo deploy.
 
-First, run the development server:
+## Desenvolvimento e preview
 
-```bash
+Use Node.js 22.19 ou uma versão mais recente da linha 22.
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Para testar a exportação estática com o mesmo roteamento do Pages, gere `out/` e abra `http://localhost:8788`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```sh
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+O Pages lê os redirecionamentos e cabeçalhos de `public/_redirects` e `public/_headers`. O build inclui os arquivos WebP da galeria e do retrato e baixa as fontes usadas pelo site.
 
-## Learn More
+## Deploy no Cloudflare Pages
 
-To learn more about Next.js, take a look at the following resources:
+Antes de publicar este código em `main`, confira se a Vercel expõe as variáveis de sistema em **Settings → Environment Variables**. Com `VERCEL=1`, o build da Vercel continua usando o servidor Next.js com os redirecionamentos e cabeçalhos atuais durante a transição. [Variáveis de sistema da Vercel](https://vercel.com/docs/environment-variables/system-environment-variables)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Em **Workers & Pages**, crie um projeto **Pages** conectado a `EricMariano/homepage`.
+2. Use a branch `main`, o preset **Next.js (Static HTML Export)**, o comando `npm run build`, a saída `out` e a imagem de build v3. Use a raiz do repositório como diretório de trabalho.
+3. No endereço `*.pages.dev`, teste as homes e o blog nos dois idiomas, um post, `/md`, `/md/post`, `/robots.txt`, `/sitemap.xml`, os redirecionamentos e um 404. Ative **Web Analytics** em **Metrics** para coletar as métricas do Pages. [Deploy estático](https://developers.cloudflare.com/pages/framework-guides/nextjs/deploy-a-static-nextjs-site/) · [Web Analytics](https://developers.cloudflare.com/pages/how-to/web-analytics/)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## DNS e Registro.br
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Adicione `ericmariano.com.br` como zona na mesma conta Cloudflare do projeto Pages. Compare os registros importados com os do Registro.br. Copie eventuais registros de e-mail, verificações e subdomínios. Durante a troca de nameservers, mantenha os registros web apontados para a Vercel com proxy desativado (**DNS only**). Guarde esses valores para uma eventual volta à Vercel. [Preparar a zona](https://developers.cloudflare.com/dns/zone-setups/full-setup/setup/)
+2. No Registro.br, abra o domínio e vá a **DNS → Alterar servidores DNS**. Informe os dois nameservers atribuídos à zona pela Cloudflare e salve. O Registro.br administra o DNSSEC dos seus próprios servidores automaticamente. Ao sair deles, ele remove a chave antiga e leva pelo menos duas horas para publicar a nova delegação. Aguarde o status **Active** na Cloudflare e confira se o site ainda responde pela Vercel. [Transição do DNS autoritativo](https://registro.br/tecnologia/caracteristicas-tecnicas/)
+3. Em **Pages → Custom domains**, adicione `www.ericmariano.com.br` e `ericmariano.com.br`, um de cada vez. Confirme a substituição dos apontamentos web durante a associação e aguarde a ativação de cada domínio. O endereço canônico do conteúdo usa `www`. Teste HTTPS, `/en`, `/pt` e os links antigos nos dois hosts. [Domínios personalizados](https://developers.cloudflare.com/pages/configuration/custom-domains/)
+4. Em **Cloudflare → DNS → Settings**, habilite o DNSSEC e cadastre o novo registro DS no Registro.br. Confira o status do DNSSEC na Cloudflare antes de encerrar a migração. Se precisar voltar à Vercel, restaure seus apontamentos web na zona Cloudflare. Mantenha o projeto Vercel disponível até validar os dois domínios. [Ativar DNSSEC](https://developers.cloudflare.com/dns/dnssec/)

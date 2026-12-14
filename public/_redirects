@@ -1,0 +1,3 @@
+/ /en 307
+/posts/:slug /en/posts/:slug 308
+/posts/:slug/ /en/posts/:slug 308

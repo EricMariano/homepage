@@ -1,15 +1,22 @@
 import type { StaticImageData } from "next/image";
 import type { Locale } from "@/i18n/config";
-import rockyMountains from "../../public/artwork/rocky-mountains-bierstadt-1863.jpg";
-import thunderStorm from "../../public/artwork/approaching-thunder-storm-heade-1859.jpg";
-import parthenon from "../../public/artwork/parthenon-church-1871.jpg";
-import schlossMilkel from "../../public/artwork/schloss-milkel-carus-1833-1835.jpg";
-import mountainMorning from "../../public/artwork/morning-on-the-mountain-hubbard-1856.jpg";
-import cypresses from "../../public/artwork/cypresses-van-gogh-1889.jpg";
+import rockyMountains from "@/assets/artwork/rocky-mountains-bierstadt-1863.webp";
+import thunderStorm from "@/assets/artwork/approaching-thunder-storm-heade-1859.webp";
+import parthenon from "@/assets/artwork/parthenon-church-1871.webp";
+import schlossMilkel from "@/assets/artwork/schloss-milkel-carus-1833-1835.webp";
+import mountainMorning from "@/assets/artwork/morning-on-the-mountain-hubbard-1856.webp";
+import cypresses from "@/assets/artwork/cypresses-van-gogh-1889.webp";
+import rockyMountainsSmall from "@/assets/artwork/rocky-mountains-bierstadt-1863-640.webp";
+import thunderStormSmall from "@/assets/artwork/approaching-thunder-storm-heade-1859-640.webp";
+import parthenonSmall from "@/assets/artwork/parthenon-church-1871-640.webp";
+import schlossMilkelSmall from "@/assets/artwork/schloss-milkel-carus-1833-1835-640.webp";
+import mountainMorningSmall from "@/assets/artwork/morning-on-the-mountain-hubbard-1856-640.webp";
+import cypressesSmall from "@/assets/artwork/cypresses-van-gogh-1889-640.webp";
 
 interface GalleryArtwork {
   id: string;
   image: StaticImageData;
+  smallImage: StaticImageData;
   title: string;
   year: string;
   artist: string;
@@ -21,6 +28,7 @@ export const artworks: readonly GalleryArtwork[] = [
   {
     id: "cypresses-van-gogh-1889",
     image: cypresses,
+    smallImage: cypressesSmall,
     title: "Cypresses",
     year: "1889",
     artist: "Vincent van Gogh",
@@ -33,6 +41,7 @@ export const artworks: readonly GalleryArtwork[] = [
   {
     id: "rocky-mountains-bierstadt-1863",
     image: rockyMountains,
+    smallImage: rockyMountainsSmall,
     title: "The Rocky Mountains, Lander's Peak",
     year: "1863",
     artist: "Albert Bierstadt",
@@ -45,6 +54,7 @@ export const artworks: readonly GalleryArtwork[] = [
   {
     id: "approaching-thunder-storm-heade-1859",
     image: thunderStorm,
+    smallImage: thunderStormSmall,
     title: "Approaching Thunder Storm",
     year: "1859",
     artist: "Martin Johnson Heade",
@@ -57,6 +67,7 @@ export const artworks: readonly GalleryArtwork[] = [
   {
     id: "parthenon-church-1871",
     image: parthenon,
+    smallImage: parthenonSmall,
     title: "The Parthenon",
     year: "1871",
     artist: "Frederic Edwin Church",
@@ -69,6 +80,7 @@ export const artworks: readonly GalleryArtwork[] = [
   {
     id: "schloss-milkel-carus-1833-1835",
     image: schlossMilkel,
+    smallImage: schlossMilkelSmall,
     title: "Schloss Milkel in Moonlight",
     year: "ca. 1833–35",
     artist: "Carl Gustav Carus",
@@ -81,6 +93,7 @@ export const artworks: readonly GalleryArtwork[] = [
   {
     id: "morning-on-the-mountain-hubbard-1856",
     image: mountainMorning,
+    smallImage: mountainMorningSmall,
     title: "Morning on the Mountain",
     year: "1856",
     artist: "Richard William Hubbard",

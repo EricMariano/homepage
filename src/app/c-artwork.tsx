@@ -25,6 +25,7 @@ export function Artwork({ dict, locale }: { dict: Dictionary["artwork"]; locale:
         <Image
           key={artwork.id}
           src={artwork.image}
+          loader={({ width }) => width <= artwork.smallImage.width ? artwork.smallImage.src : artwork.image.src}
           alt={artwork.alt[locale]}
           priority
           placeholder="blur"

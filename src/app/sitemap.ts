@@ -3,6 +3,8 @@ import { locales } from '@/i18n/config'
 import { getPosts } from '@/lib/posts'
 import { SITE_URL, languageAlternates } from '@/lib/site'
 
+export const dynamic = 'force-static'
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const lastModified = new Date()
 
