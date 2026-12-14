@@ -42,7 +42,7 @@ export const pt: Dictionary = {
       lengthLabel: "Tamanho da biografia",
       short: [
         "Sou engenheiro de IA e de software, especializado em LLMs, RAG e agentes de IA, com uma base sólida em desenvolvimento full-stack (TypeScript, Python, React e Node.js).",
-        "Liderei um time de 6 pessoas na construção de um SaaS AI-first na Novasce, projetei uma arquitetura GraphRAG multimodal no Virtual Humans Lab (PUCRS) e curso Ciência da Computação na Universidade Tiradentes (UNIT). Publiquei 2 artigos sobre RAG e agentes virtuais, apresentados no SIBGRAPI 2026.",
+        "Liderei um time de 6 pessoas na construção de um SaaS AI-first, projetei uma arquitetura GraphRAG multimodal no Virtual Humans Lab (PUCRS) e curso Ciência da Computação na Universidade Tiradentes (UNIT). Publiquei 2 artigos sobre RAG e agentes virtuais, apresentados no SIBGRAPI 2026.",
       ],
       long: {
         intro: [
@@ -53,8 +53,8 @@ export const pt: Dictionary = {
           "Coloquei em produção um sistema RAG para consultar políticas internas em linguagem natural, construindo o pipeline completo: upload, chunking, embeddings assíncronos (BullMQ + Redis) e indexação versionada no Pinecone.",
           "Alcancei 92% de acurácia em análise de sentimento em tempo real para atendimento ao cliente, fazendo fine-tuning de modelos BERT e servindo as inferências por um backend em FastAPI.",
           "Tornei a adoção de IA corporativa segura, implementando permissões por departamento, isolamento de dados por perfil e rastreamento de tokens, e conectando o sistema a agentes e ao Microsoft Teams por meio de um servidor MCP e de um bot com Bot Framework.",
-          "Liderei um time de 6 pessoas na construção de um SaaS AI-first na Novasce, com agentes de IA integrados ao WhatsApp, mobile e web, aumentando a produtividade das entregas em mais de 60% com processos padronizados e onboarding técnico.",
-          "Arquitetei um ERP multi-tenant para backoffice e financeiro de condomínios, com integrações a APIs bancárias (Itaú, DelBank), e construí um atendimento ao cliente por VoIP, e-mail e WhatsApp em um único módulo.",
+          "Liderei um time de 6 pessoas na construção de um SaaS AI-first, com agentes de IA integrados ao WhatsApp, mobile e web, aumentando a produtividade das entregas em mais de 60% com processos padronizados e onboarding técnico.",
+          "Arquitetei um ERP multi-tenant para backoffice e financeiro de condomínios, com integrações a APIs bancárias, e construí um atendimento ao cliente por VoIP, e-mail e WhatsApp em um único módulo.",
         ],
         outro: [
           "Publiquei 2 artigos sobre RAG e agentes virtuais, apresentados no SIBGRAPI 2026.",
@@ -63,9 +63,9 @@ export const pt: Dictionary = {
         ],
         stackHeading: "Stack técnica",
         stack: [
-          { label: "IA", items: "LangChain, LangGraph, LightRAG, OpenAI, Claude, Ollama, Pinecone, MCP, HuggingFace" },
+          { label: "IA", items: "LangChain, LangGraph, LightRAG, OpenAI, Claude, Ollama, Pinecone, MCP, HuggingFace, Langfuse" },
           { label: "Backend", items: "Python, TypeScript, FastAPI, NestJS, Prisma, BullMQ, Socket.IO" },
-          { label: "Dados & Infra", items: "PostgreSQL, Redis, MinIO, Docker, AWS Lambda, CI/CD" },
+          { label: "Dados & Infra", items: "PostgreSQL, Redis, MinIO, Docker, AWS Lambda, Azure, CI/CD" },
           { label: "Frontend & Mobile", items: "Next.js, React, React Native, Swift" },
         ],
       },

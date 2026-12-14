@@ -11,12 +11,12 @@ export interface Project {
 
 export const projects: Project[] = [
     {
-        title: "Conversa Lens",
+        title: "sentiment-classifier",
         description: {
             pt: "Análise de conversas de atendimento em português com Jev, LLMs e sinais de voz",
             en: "Portuguese customer service conversation analysis with Jev, LLMs, and voice signals",
         },
-        link: "https://github.com/EricMariano/conversa-lens"
+        link: "https://github.com/EricMariano/sentiment-classifier"
     },
     {
         title: "jev-lanes",

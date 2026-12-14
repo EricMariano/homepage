@@ -39,7 +39,7 @@ export const en = {
       lengthLabel: "Biography length",
       short: [
         "I’m an AI and software engineer specialized in LLMs, RAG, and AI agents, with a solid full-stack foundation in TypeScript, Python, React, and Node.js.",
-        "I’ve led a team of 6 building an AI-first SaaS at Novasce, designed a multimodal GraphRAG architecture at the Virtual Humans Lab (PUCRS), and I study Computer Science at Universidade Tiradentes (UNIT). I’ve published 2 papers on RAG and virtual agents, presented at SIBGRAPI 2026.",
+        "I’ve led a team of 6 building an AI-first SaaS, designed a multimodal GraphRAG architecture at the Virtual Humans Lab (PUCRS), and I study Computer Science at Universidade Tiradentes (UNIT). I’ve published 2 papers on RAG and virtual agents, presented at SIBGRAPI 2026.",
       ],
       long: {
         intro: [
@@ -50,8 +50,8 @@ export const en = {
           "Shipped a production RAG system for querying internal policies in natural language, by building the full pipeline: upload, chunking, async embeddings (BullMQ + Redis), and versioned indexing in Pinecone.",
           "Reached 92% accuracy in real-time sentiment analysis for customer service, by fine-tuning BERT models and serving inferences through a FastAPI backend.",
           "Made enterprise AI safe to adopt, by implementing per-department permissions, per-profile data isolation, token tracking, and connecting the system to agents and Microsoft Teams through an MCP server and a Bot Framework bot.",
-          "Led a team of 6 building an AI-first SaaS at Novasce, with AI agents integrated into WhatsApp, mobile, and web, increasing delivery productivity by 60%+ through standardized processes and technical onboarding.",
-          "Architected a multi-tenant ERP for condominium back-office and finance, with banking API integrations (Itaú, DelBank), and built a customer service across VoIP, email, and WhatsApp in a single module.",
+          "Led a team of 6 building an AI-first SaaS, with AI agents integrated into WhatsApp, mobile, and web, increasing delivery productivity by 60%+ through standardized processes and technical onboarding.",
+          "Architected a multi-tenant ERP for condominium back-office and finance, with banking API integrations, and built a customer service across VoIP, email, and WhatsApp in a single module.",
         ],
         outro: [
           "Published 2 papers on RAG and virtual agents, presented at SIBGRAPI 2026.",
@@ -60,9 +60,9 @@ export const en = {
         ],
         stackHeading: "Tech stack",
         stack: [
-          { label: "AI", items: "LangChain, LangGraph, LightRAG, OpenAI, Claude, Ollama, Pinecone, MCP, HuggingFace" },
+          { label: "AI", items: "LangChain, LangGraph, LightRAG, OpenAI, Claude, Ollama, Pinecone, MCP, HuggingFace, Langfuse" },
           { label: "Backend", items: "Python, TypeScript, FastAPI, NestJS, Prisma, BullMQ, Socket.IO" },
-          { label: "Data & Infra", items: "PostgreSQL, Redis, MinIO, Docker, AWS Lambda, CI/CD" },
+          { label: "Data & Infra", items: "PostgreSQL, Redis, MinIO, Docker, AWS Lambda, Azure, CI/CD" },
           { label: "Frontend & Mobile", items: "Next.js, React, React Native, Swift" },
         ],
       },
